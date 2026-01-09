@@ -11,7 +11,7 @@ with open('model.joblib','rb') as file:
     model = joblib.load(file)
     
 
-st.title('HELP NGO Organization')
+st.title('GeoAid – Data-Driven Aid Allocation Engine')
 st.subheader('This application will help to identify the development category of a country using socio-economic factors. Original data has been clustered using KMeans.')
 
 # Lets take inputs from the user
